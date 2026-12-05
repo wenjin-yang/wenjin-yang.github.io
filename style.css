@@ -33,7 +33,7 @@
   --radius: 0;
   --radius-sm: 0;
 
-  /* light: paper white, near-black ink, red accent (default scheme) */
+  /* light: paper white, near-black ink, blue accent (default scheme) */
   --bg: #ffffff;
   --bg-2: #ffffff;
   --panel: #ffffff;
@@ -44,9 +44,9 @@
   --border: #c8c8c4;
   --border-strong: #111111;
   --rule: #c8c8c4;
-  /* red is the default; [data-scheme] overrides the six --ac-* vars below */
-  --ac-l: #d81e28; --ac-ink-l: #b3121a; --ac-soft-l: rgba(216, 30, 40, .08);
-  --ac-d: #ff4a45; --ac-ink-d: #ff6b66; --ac-soft-d: rgba(255, 74, 69, .12);
+  /* blue is the default; [data-scheme] overrides the six --ac-* vars below */
+  --ac-l: #1a43c4; --ac-ink-l: #173ba8; --ac-soft-l: rgba(26, 67, 196, .08);
+  --ac-d: #7fa8ff; --ac-ink-d: #a8c4ff; --ac-soft-d: rgba(127, 168, 255, .12);
   --accent: var(--ac-l);
   --accent-ink: var(--ac-ink-l);
   --accent-soft: var(--ac-soft-l);

@@ -43,18 +43,18 @@
     red: "d81e28", blue: "1a43c4", green: "0d7350",
     violet: "6334c4", amber: "945400", graphite: "2f353d"
   };
-  var scheme = "red";
-  try { scheme = localStorage.getItem("wy:scheme") || "red"; } catch (e) {}
-  if (SCHEMES.indexOf(scheme) < 0) { scheme = "red"; }
+  var scheme = "blue";
+  try { scheme = localStorage.getItem("wy:scheme") || "blue"; } catch (e) {}
+  if (SCHEMES.indexOf(scheme) < 0) { scheme = "blue"; }
 
   function setFavicon(v) {
     var l = document.querySelector('link[rel="icon"]');
     if (!l) { return; }
-    var c = SCHEME_COLORS[v] || SCHEME_COLORS.red;
+    var c = SCHEME_COLORS[v] || SCHEME_COLORS.blue;
     l.setAttribute("href", "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23" + c + "'/><text x='32' y='47' font-size='40' font-family='Helvetica,Arial' font-weight='700' fill='white' text-anchor='middle'>W</text></svg>");
   }
   function setScheme(v) {
-    var val = SCHEMES.indexOf(v) >= 0 ? v : "red";
+    var val = SCHEMES.indexOf(v) >= 0 ? v : "blue";
     scheme = val;
     document.documentElement.setAttribute("data-scheme", val);
     $$("#schemeSwitch .scheme-dot").forEach(function (b) {
