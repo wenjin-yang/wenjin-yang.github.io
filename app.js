@@ -93,8 +93,8 @@
 
   /* ── identity column: tag chips & milestones ────────────────── */
   var TAGS = {
-    zh: ["CS 硕士", "算法研究", "AI for Science", "时序预测", "电池 SOH", "PyTorch", "表征学习", "Linux"],
-    en: ["M.S. CS", "Algorithm Research", "AI for Science", "Time Series", "Battery SOH", "PyTorch", "Representation", "Linux"],
+    zh: ["算法研究", "AI for Science", "时序预测", "电池 SOH", "PyTorch", "表征学习", "Linux"],
+    en: ["Algorithm Research", "AI for Science", "Time Series", "Battery SOH", "PyTorch", "Representation", "Linux"],
   };
   var MILESTONES = [
     { date: "2025.07", zh: "加入宁德时代 21C 创新实验室", en: "Joined CATL 21C Innovation Lab" },
