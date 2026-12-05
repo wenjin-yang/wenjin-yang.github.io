@@ -117,14 +117,6 @@ window.SITE = (function () {
       tags: ["LSTM", "XGBoost", "Clustering", "Feature Engineering"],
       metric: { zh: "200 辆实车验证 · MAE 0.91% / RMSE 1.12%", en: "Validated on 200 on-road EVs · MAE 0.91% / RMSE 1.12%" },
     },
-    {
-      idx: "R04 / AI4S vision",
-      title: { zh: "面向 AI4S 的电池基础模型", en: "Toward a Battery Foundation Model" },
-      en: "data scarcity × physical constraints",
-      body: { zh: "更长期的问题：在极早期、小样本条件下，如何让系统状态预测兼具跨工况泛化能力与物理可解释性？围绕稀疏表征 + 物理先验嵌入展开，并进一步探索系统隐状态演化规律的学习与推演，迈向电池退化动力学的可推断、可外推建模。", en: "The bigger question: under extremely early, few-sample conditions, can system-state prediction be both cross-condition generalizable and physically interpretable? I work on sparse representations + embedding physical priors, and further toward learning latent state evolution for inferable, extrapolatable modeling of battery degradation dynamics." },
-      tags: ["AI4S", "Physics-informed DL", "Foundation Model", "Bayesian Opt."],
-      metric: { zh: "关注方向：AI4S / DS / AI / ML", en: "Focus: AI4S / DS / AI / ML" },
-    },
   ];
 
   /* ── publications ────────────────────────────────────────────── */
